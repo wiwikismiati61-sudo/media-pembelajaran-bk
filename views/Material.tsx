@@ -102,6 +102,23 @@ const initialSlides: SlideData[] = [
     icon: <BrainCircuit size={80} className="text-white opacity-90" />,
     gradient: "from-amber-500 to-orange-600",
     accent: "bg-amber-500"
+  },
+  {
+    id: 6,
+    category: "Video Pembelajaran",
+    title: "Dampak Media Sosial",
+    subtitle: "Yuk Tonton Video Singkat Ini!",
+    description: "Video singkat ini memberikan gambaran tentang bagaimana media sosial mempengaruhi kehidupan kita sehari-hari. Penting untuk memahami sisi lain dari layar yang kita lihat setiap hari.",
+    points: [
+      "**Visual Menarik:** Penjelasan padat dalam format video pendek.",
+      "**Pesan Utama:** Kesadaran akan penggunaan media sosial secara bijak.",
+      "**Refleksi:** Apa yang kamu rasakan setelah menonton video ini?"
+    ],
+    fact: "Video berdurasi pendek kini menjadi cara tercepat untuk menyerap informasi penting di era digital.",
+    icon: <Youtube size={80} className="text-white opacity-90" />,
+    gradient: "from-red-600 to-red-800",
+    accent: "bg-red-600",
+    videoUrl: "https://www.youtube.com/watch?v=emUUmOynd6M"
   }
 ];
 
